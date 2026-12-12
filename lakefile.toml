@@ -1,0 +1,6 @@
+name = "jp_constitution_loophole"
+version = "0.1.0"
+defaultTargets = ["JpConstitutionLoophole"]
+
+[[lean_lib]]
+name = "JpConstitutionLoophole"
